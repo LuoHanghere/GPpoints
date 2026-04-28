@@ -1,0 +1,59 @@
+# Python cache/build
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE / workspace
+.vscode/
+.idea/
+.trae/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Generated outputs and experiment artifacts
+outputs/
+src/**/outputs/
+src/**/images/
+src/**/vtk/
+src/**/DataFile1/
+src/**/AllImages/
+src/**/Results_*/
+src/**/dataset/
+src/reconstruct/Cxy/
+src/reconstruct/LiYuanLin/
+
+## Data / binary / reports not for source management
+*.csv
+*.json
+*.npy
+*.npz
+*.feather
+*.pt
+*.pth
+*.vtu
+*.vtp
+*.cgns
+*.xlsx
+*.zip
+*.rtf
+*.pdf
+*.txt
+*.log
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.webp
